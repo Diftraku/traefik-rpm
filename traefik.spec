@@ -1,7 +1,7 @@
 %define debug_package %{nil}
 
 Name:           traefik
-Version:        3.7.15
+Version:        3.8.3
 Release:        1%{?dist}
 Summary:        The Cloud Native Application Proxy
 ExclusiveArch:  x86_64
@@ -71,6 +71,9 @@ rm -rf %{buildroot}
 %doc %{_docdir}/%{name}/LICENSE
 
 %changelog
+* Sun Dec 20 2026 Diftraku <diftraku@gmail.com> - 3.8.3-1
+- Yeet to v3.8.3
+
 * Tue Oct 21 2026 Diftraku <diftraku@gmail.com> - 3.7.15-1
 - Yeet to v3.7.15
 
